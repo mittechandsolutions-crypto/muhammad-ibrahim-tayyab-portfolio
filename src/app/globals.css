@@ -636,7 +636,9 @@ a {
   }
 
   .wordmark {
-    font-size: 24px;
+    font-size: clamp(11px, 3.8vw, 18px);
+    letter-spacing: -0.8px;
+    white-space: nowrap;
   }
 
   .main-nav {

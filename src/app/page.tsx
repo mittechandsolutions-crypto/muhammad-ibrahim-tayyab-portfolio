@@ -65,7 +65,7 @@ export default function Home() {
           href="#home"
           aria-label="Muhammah Ibrahim Tayyab, home"
         >
-          MIT<span>.</span>
+          Muhammah Ibrahim Tayyab
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#work">Work</a>
@@ -99,14 +99,14 @@ export default function Home() {
                 Explore my work <ArrowIcon />
               </a>
               <a className="text-link" href="#work">
-                Get in touch <span aria-hidden="true">↗</span>
+                View projects <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
 
           <div className="hero-note" aria-label="Portfolio introduction">
             <div className="note-orbit">
-              <span className="orbit-center">O.</span>
+              <span className="orbit-center">MIT</span>
               <span className="orbit-dot orbit-dot-one" />
               <span className="orbit-dot orbit-dot-two" />
             </div>
@@ -229,7 +229,7 @@ export default function Home() {
           href="#home"
           aria-label="Muhammah Ibrahim Tayyab, back to top"
         >
-          MIT<span>.</span>
+          Muhammah Ibrahim Tayyab
         </a>
         <p>Thoughtfully made on the web.</p>
         <a
