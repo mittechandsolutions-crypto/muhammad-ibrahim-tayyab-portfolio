@@ -81,7 +81,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">
               <span className="status-dot" />
-              MUHAMMAH IBRAHIM TAYYAB · WEB DEVELOPER
+              MUHAMMAD IBRAHIM TAYYAB · WEB DEVELOPER
             </p>
             <h1>
               Websites with
@@ -106,7 +106,13 @@ export default function Home() {
 
           <div className="hero-note" aria-label="Portfolio introduction">
             <div className="note-orbit">
-              <span className="orbit-center">MIT</span>
+              <span className="orbit-center">
+                Muhammad
+                <br />
+                Ibrahim
+                <br />
+                Tayyab
+              </span>
               <span className="orbit-dot orbit-dot-one" />
               <span className="orbit-dot orbit-dot-two" />
             </div>

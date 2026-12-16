@@ -231,9 +231,10 @@ a {
 
 .orbit-center {
   color: var(--accent);
-  font-size: 20px;
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: -1px;
+  line-height: 1.15;
+  text-align: center;
 }
 
 .orbit-dot {
@@ -583,19 +584,19 @@ a {
   }
 
   .note-orbit {
-    width: 42px;
-    height: 42px;
-    flex: 0 0 42px;
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
     margin: 0;
   }
 
   .note-orbit::before {
-    width: 31px;
-    height: 31px;
+    width: 50px;
+    height: 50px;
   }
 
   .orbit-center {
-    font-size: 13px;
+    font-size: 7px;
   }
 
   .hero-note p {
