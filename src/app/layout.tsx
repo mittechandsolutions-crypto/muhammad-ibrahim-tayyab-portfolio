@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Owais | Web Developer & Digital Creative",
+  title: "Muhammah Ibrahim Tayyab | Web Developer",
   description:
-    "Thoughtful, modern websites for businesses ready to make an impression. Explore selected web projects by Owais.",
+    "Explore web projects by Muhammah Ibrahim Tayyab, featuring thoughtful, modern websites for businesses.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

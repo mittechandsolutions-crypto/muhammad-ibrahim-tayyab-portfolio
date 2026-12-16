@@ -60,14 +60,18 @@ export default function Home() {
   return (
     <>
       <header className="site-header">
-        <a className="wordmark" href="#home" aria-label="Owais, home">
-          owais<span>.</span>
+        <a
+          className="wordmark"
+          href="#home"
+          aria-label="Muhammah Ibrahim Tayyab, home"
+        >
+          MIT<span>.</span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#work">Work</a>
           <a href="#about">About</a>
-          <a className="nav-contact" href="#contact">
-            Let&apos;s talk <span aria-hidden="true">↗</span>
+          <a className="nav-contact" href="#work">
+            Projects <span aria-hidden="true">↗</span>
           </a>
         </nav>
       </header>
@@ -77,7 +81,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">
               <span className="status-dot" />
-              WEB DEVELOPER &amp; DIGITAL CREATIVE
+              MUHAMMAH IBRAHIM TAYYAB · WEB DEVELOPER
             </p>
             <h1>
               Websites with
@@ -94,7 +98,7 @@ export default function Home() {
               <a className="button button-dark" href="#work">
                 Explore my work <ArrowIcon />
               </a>
-              <a className="text-link" href="#contact">
+              <a className="text-link" href="#work">
                 Get in touch <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -194,13 +198,8 @@ export default function Home() {
                 first impression to the final click, every part of a website
                 should feel considered.
               </p>
-              <a
-                className="text-link"
-                href="https://github.com/mittechandsolutions-crypto"
-                target="_blank"
-                rel="noreferrer"
-              >
-                More on GitHub <span aria-hidden="true">↗</span>
+              <a className="text-link" href="#work">
+                Explore the live websites <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -217,26 +216,26 @@ export default function Home() {
           </div>
           <a
             className="button button-light"
-            href="https://github.com/mittechandsolutions-crypto"
-            target="_blank"
-            rel="noreferrer"
+            href="#work"
           >
-            Find me on GitHub <ArrowIcon />
+            Explore my projects <ArrowIcon />
           </a>
         </section>
       </main>
 
       <footer className="site-footer section-shell">
-        <a className="wordmark" href="#home" aria-label="Owais, back to top">
-          owais<span>.</span>
+        <a
+          className="wordmark"
+          href="#home"
+          aria-label="Muhammah Ibrahim Tayyab, back to top"
+        >
+          MIT<span>.</span>
         </a>
         <p>Thoughtfully made on the web.</p>
         <a
-          href="https://github.com/mittechandsolutions-crypto"
-          target="_blank"
-          rel="noreferrer"
+          href="#work"
         >
-          GITHUB <span aria-hidden="true">↗</span>
+          SELECTED WORK <span aria-hidden="true">↗</span>
         </a>
       </footer>
     </>

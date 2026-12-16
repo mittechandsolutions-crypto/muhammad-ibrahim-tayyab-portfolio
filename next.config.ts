@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   basePath:
-    process.env.GITHUB_ACTIONS === "true" ? "/owais-portfolio" : undefined,
+    process.env.GITHUB_ACTIONS === "true"
+      ? "/muhammah-ibrahim-tayyab-portfolio"
+      : undefined,
   turbopack: {
     rules: {
       "*.css": {

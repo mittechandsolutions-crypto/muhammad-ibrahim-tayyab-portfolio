@@ -1,6 +1,6 @@
-# Owais Portfolio
+# Muhammah Ibrahim Tayyab Portfolio
 
-A responsive Next.js portfolio featuring three live client projects.
+A responsive Next.js portfolio featuring three live projects.
 
 ## Run locally
 
@@ -14,9 +14,9 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Publish to GitHub Pages
 
 The `main` branch automatically builds the static site and deploys it to
-GitHub Pages. The production URL is:
+GitHub Pages:
 
-<https://mittechandsolutions-crypto.github.io/owais-portfolio/>
+<https://mittechandsolutions-crypto.github.io/muhammah-ibrahim-tayyab-portfolio/>
 
 To publish manually, run `npm run build`; the static site is generated in
 `out/`. The project-specific GitHub Pages path is applied during the GitHub
