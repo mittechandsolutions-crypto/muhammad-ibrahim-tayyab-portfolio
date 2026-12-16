@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   },
   basePath:
     process.env.GITHUB_ACTIONS === "true"
-      ? "/muhammah-ibrahim-tayyab-portfolio"
+      ? "/muhammad-ibrahim-tayyab-portfolio"
       : undefined,
   turbopack: {
     rules: {

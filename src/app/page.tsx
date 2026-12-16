@@ -63,9 +63,9 @@ export default function Home() {
         <a
           className="wordmark"
           href="#home"
-          aria-label="Muhammah Ibrahim Tayyab, home"
+          aria-label="Muhammad Ibrahim Tayyab, home"
         >
-          Muhammah Ibrahim Tayyab
+          Muhammad Ibrahim Tayyab
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#work">Work</a>
@@ -227,9 +227,9 @@ export default function Home() {
         <a
           className="wordmark"
           href="#home"
-          aria-label="Muhammah Ibrahim Tayyab, back to top"
+          aria-label="Muhammad Ibrahim Tayyab, back to top"
         >
-          Muhammah Ibrahim Tayyab
+          Muhammad Ibrahim Tayyab
         </a>
         <p>Thoughtfully made on the web.</p>
         <a
