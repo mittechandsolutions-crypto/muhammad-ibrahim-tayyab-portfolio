@@ -1,9 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
+  },
+  basePath:
+    process.env.GITHUB_ACTIONS === "true" ? "/owais-portfolio" : undefined,
   turbopack: {
     rules: {
       "*.css": {
